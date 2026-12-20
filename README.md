@@ -33,6 +33,7 @@ It is also a good place where I can redirect someone who is going to start with 
 - [This Week In React](https://thisweekinreact.com)
 - [JavaScript Weekly](https://javascriptweekly.com)
 - [Bytes](https://bytes.dev)
+- [Android - Product News](https://developer.android.com/blog/categories/product-news)
 
 ## Video
 
